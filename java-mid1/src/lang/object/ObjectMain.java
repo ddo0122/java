@@ -6,7 +6,9 @@ public class ObjectMain {
         child.childMethod();
         child.parentMethod();
 
+        //toString은 Object 클래스의 메서드
         String string = child.toString();
         System.out.println(string);
+
     }
 }
